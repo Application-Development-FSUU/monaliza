@@ -1,0 +1,67 @@
+<svg width="400" height="400" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="skinGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#fdbcb4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f5a99a;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="hairGrad">
+      <stop offset="0%" style="stop-color:#3d2817;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a0f0a;stop-opacity:1" />
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="400" height="400" fill="url(#bgGrad)"/>
+
+  <!-- Neck -->
+  <rect x="170" y="240" width="60" height="40" fill="url(#skinGrad)"/>
+
+  <!-- Head -->
+  <circle cx="200" cy="150" r="70" fill="url(#skinGrad)"/>
+
+  <!-- Hair -->
+  <path d="M 130 150 Q 130 80 200 80 Q 270 80 270 150" fill="url(#hairGrad)"/>
+  <path d="M 140 110 Q 150 90 170 95 Q 190 85 210 92 Q 230 88 260 110" fill="url(#hairGrad)" opacity="0.8"/>
+
+  <!-- Ears -->
+  <ellipse cx="130" cy="150" rx="18" ry="30" fill="url(#skinGrad)"/>
+  <ellipse cx="270" cy="150" rx="18" ry="30" fill="url(#skinGrad)"/>
+
+  <!-- Eyes -->
+  <ellipse cx="175" cy="130" rx="12" ry="16" fill="#ffffff"/>
+  <ellipse cx="225" cy="130" rx="12" ry="16" fill="#ffffff"/>
+
+  <!-- Pupils -->
+  <circle cx="178" cy="135" r="8" fill="#2d3748"/>
+  <circle cx="228" cy="135" r="8" fill="#2d3748"/>
+
+  <!-- Eye shine -->
+  <circle cx="180" cy="133" r="3" fill="#ffffff"/>
+  <circle cx="230" cy="133" r="3" fill="#ffffff"/>
+
+  <!-- Eyebrows -->
+  <path d="M 160 110 Q 175 105 190 110" stroke="#1a0f0a" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <path d="M 210 110 Q 225 105 240 110" stroke="#1a0f0a" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+
+  <!-- Nose -->
+  <path d="M 200 130 L 200 160 M 195 160 L 205 160" stroke="#d4a097" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+  <!-- Mouth -->
+  <path d="M 175 175 Q 200 190 225 175" stroke="#d67565" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+
+  <!-- Blush -->
+  <ellipse cx="145" cy="150" rx="15" ry="12" fill="#ff9999" opacity="0.3"/>
+  <ellipse cx="255" cy="150" rx="15" ry="12" fill="#ff9999" opacity="0.3"/>
+
+  <!-- Shirt -->
+  <path d="M 140 240 L 100 400 L 300 400 L 260 240" fill="#2d3748"/>
+  <path d="M 200 240 L 200 280 M 190 250 L 210 250" stroke="#ffffff" stroke-width="1" opacity="0.3"/>
+
+  <!-- Shoulder shading -->
+  <ellipse cx="135" cy="245" rx="25" ry="15" fill="#000000" opacity="0.1"/>
+  <ellipse cx="265" cy="245" rx="25" ry="15" fill="#000000" opacity="0.1"/>
+</svg>
